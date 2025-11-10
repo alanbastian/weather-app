@@ -1,0 +1,16 @@
+{
+  "name": "weather-cli",
+  "version": "1.0.0",
+  "description": "Simple CLI to fetch current weather for a city (uses wttr.in)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js \"London\""
+  },
+  "bin": {
+    "weather": "index.js"
+  },
+  "keywords": ["weather", "cli", "wttr"],
+  "author": "",
+  "license": "MIT"
+}
